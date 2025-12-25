@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Dashboard - Transaksi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <h2>Potato Wedges</h2>
+            <ul>
+                <li>Dashboard</li>
+                <li class="active">Transaksi</li>
+                <li>Produk</li>
+                <li>Laporan</li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>Daftar Transaksi</h1>
+                <div class="user-info">Admin Kasir</div>
+            </header>
+
+            <section class="stats-grid">
+                <div class="card">
+                    <h3>Total Revenue</h3>
+                    <p class="value">Rp 25.500.000</p>
+                </div>
+                <div class="card">
+                    <h3>Total Transaksi</h3>
+                    <p class="value">124</p>
+                </div>
+                <div class="card">
+                    <h3>Avg. Order Value</h3>
+                    <p class="value">Rp 205.000</p>
+                </div>
+            </section>
+
+            <section class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID Transaksi</th>
+                            <th>Tanggal</th>
+                            <th>Pelanggan</th>
+                            <th>Total</th>
+                            <th>Metode</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#TRX-001</td>
+                            <td>18 Des 2025</td>
+                            <td>Muhammad Bintang Gunawan</td>
+                            <td>Rp 450.000</td>
+                            <td>E-Wallet</td>
+                            <td><span class="status success">Lunas</span></td>
+                        </tr>
+                        <tr>
+                            <td>#TRX-002</td>
+                            <td>16 Des 2025</td>
+                            <td>Dinta Fridayanti</td>
+                            <td>Rp 40.000</td>
+                            <td>Transfer Bank</td>
+                            <td><span class="status success">Lunas</span></td>
+                        </tr>
+                        <tr>
+                            <td>#TRX-003</td>
+                            <td>15 Des 2025</td>
+                            <td>Tiara Safitri</td>
+                            <td>Rp 10.000</td>
+                            <td>Cash</td>
+                            <td><span class="status danger">Batal</span></td>
+                        </tr>
+                        <tr>
+                            <td>#TRX-004</td>
+                            <td>12 Des 2025</td>
+                            <td>Syaiful Ilham</td>
+                            <td>Rp 20.000</td>
+                            <td>E-Wallet</td>
+                            <td><span class="status pending">Pending</span></td>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

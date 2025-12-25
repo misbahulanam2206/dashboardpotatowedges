@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventaris Produk - Potato Wedges</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7fe;
+            color: #1b2559;
+            display: flex;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 260px;
+            background: #ffffff;
+            padding: 40px 20px;
+            border-right: 1px solid #e2e8f0;
+            position: fixed;
+            height: 100vh;
+        }
+        .sidebar h2 {
+            color: #f59e0b;
+            margin-bottom: 40px;
+            text-align: center;
+            font-weight: 800;
+        }
+        .sidebar ul { list-style: none; }
+        .sidebar li {
+            padding: 12px 15px;
+            margin-bottom: 8px;
+            border-radius: 12px;
+            cursor: pointer;
+            color: #a3aed0;
+        }
+        .sidebar li.active {
+            background: #fff7ed;
+            color: #f59e0b;
+            font-weight: 700;
+        }
+
+        /* Main */
+        .main-content {
+            margin-left: 260px;
+            padding: 40px;
+            width: 100%;
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        /* Clickable Card */
+        .product-link {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0px 4px 20px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 150px;
+            background: linear-gradient(135deg, #fde68a, #f59e0b);
+            border-radius: 15px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+        }
+
+        .product-cat {
+            font-size: 12px;
+            color: #a3aed0;
+            text-transform: uppercase;
+        }
+
+        .product-name {
+            font-size: 18px;
+            font-weight: 700;
+            margin: 6px 0;
+        }
+
+        .product-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+        }
+
+        .price {
+            color: #f59e0b;
+            font-weight: 800;
+        }
+
+        .stock-badge {
+            font-size: 11px;
+            padding: 4px 8px;
+            border-radius: 6px;
+            font-weight: 700;
+        }
+
+        .in-stock { background: #e6f9f0; color: #05CD99; }
+        .low-stock { background: #fff8e5; color: #ffb800; }
+        .out-stock { background: #fee2e2; color: #ef4444; }
+
+        .btn-add {
+            background: #f59e0b;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<aside class="sidebar">
+    <h2>POTATO.IO</h2>
+    <ul>
+        <li>📊 Dashboard</li>
+        <li>📈 Penjualan</li>
+        <li class="active">🍟 Produk</li>
+        <li>👥 Pelanggan</li>
+        <li>⚙️ Pengaturan</li>
+    </ul>
+</aside>
+
+<main class="main-content">
+    <div class="header-flex">
+        <div>
+            <h1>Inventaris Potato Wedges</h1>
+            <p style="color:#a3aed0;">
+                Kelola varian rasa, harga, dan stok Potato Wedges.
+            </p>
+        </div>
+        <button class="btn-add">+ Tambah Produk</button>
+    </div>
+
+    <div class="product-grid">
+
+        <a href="detail-produk.html" class="product-link">
+            <div class="product-card">
+                <div class="product-image">🍟</div>
+                <span class="product-cat">Original</span>
+                <h3 class="product-name">Potato Wedges Original</h3>
+                <div class="product-info">
+                    <span class="price">Rp 12.000</span>
+                    <span class="stock-badge in-stock">Stok: 50</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="detail-produk.html" class="product-link">
+            <div class="product-card">
+                <div class="product-image">🧀</div>
+                <span class="product-cat">Cheese</span>
+                <h3 class="product-name">Potato Wedges Cheese</h3>
+                <div class="product-info">
+                    <span class="price">Rp 15.000</span>
+                    <span class="stock-badge low-stock">tidak ada</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="detail-produk.html" class="product-link">
+            <div class="product-card">
+                <div class="product-image">🌶️</div>
+                <span class="product-cat">Spicy</span>
+                <h3 class="product-name">Potato Wedges Spicy</h3>
+                <div class="product-info">
+                    <span class="price">Rp 15.000</span>
+                    <span class="stock-badge low-stock">Habis</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="detail-produk.html" class="product-link">
+            <div class="product-card">
+                <div class="product-image">🔥</div>
+                <span class="product-cat">BBQ</span>
+                <h3 class="product-name">Potato Wedges BBQ</h3>
+                <div class="product-info">
+                    <span class="price">Rp 17.000</span>
+                    <span class="stock-badge out-stock">Habis</span>
+                </div>
+            </div>
+        </a>
+
+    </div>
+</main>
+
+</body>
+</html>
